@@ -1,0 +1,33 @@
+I20251228 11:26:58.824904 31124 incremental_pipeline.cc:237] Loading database
+I20251228 11:26:58.829254 31124 database_cache.cc:66] Loading cameras...
+I20251228 11:26:58.829359 31124 database_cache.cc:76]  1 in 0.000s
+I20251228 11:26:58.829373 31124 database_cache.cc:84] Loading matches...
+I20251228 11:26:58.832112 31124 database_cache.cc:89]  140 in 0.003s
+I20251228 11:26:58.832153 31124 database_cache.cc:105] Loading images...
+I20251228 11:26:58.874629 31124 database_cache.cc:153]  60 in 0.042s (connected 51)
+I20251228 11:26:58.874680 31124 database_cache.cc:164] Loading pose priors...
+I20251228 11:26:58.874987 31124 database_cache.cc:175]  0 in 0.000s
+I20251228 11:26:58.875004 31124 database_cache.cc:184] Building correspondence graph...
+I20251228 11:26:58.913914 31124 database_cache.cc:210]  in 0.039s (ignored 0)
+I20251228 11:26:58.914059 31124 timer.cc:91] Elapsed time: 0.001 [minutes]
+I20251228 11:26:58.924694 31124 incremental_pipeline.cc:282] Finding good initial image pair
+I20251228 11:26:59.225319 31124 incremental_pipeline.cc:306] Initializing with image pair #1 and #41
+I20251228 11:26:59.226028 31124 incremental_pipeline.cc:311] Global bundle adjustment
+I20251228 11:26:59.312512 31124 incremental_pipeline.cc:390] Registering image #2 (3)
+I20251228 11:26:59.312542 31124 incremental_pipeline.cc:393] => Image sees 158 / 8842 points
+I20251228 11:26:59.450212 31124 incremental_pipeline.cc:42] Retriangulation and Global bundle adjustment
+I20251228 11:26:59.562013 31124 incremental_pipeline.cc:390] Registering image #3 (4)
+I20251228 11:26:59.562078 31124 incremental_pipeline.cc:393] => Image sees 107 / 8842 points
+I20251228 11:26:59.816380 31124 incremental_pipeline.cc:42] Retriangulation and Global bundle adjustment
+I20251228 11:26:59.912807 31124 incremental_pipeline.cc:390] Registering image #42 (5)
+I20251228 11:26:59.912862 31124 incremental_pipeline.cc:393] => Image sees 83 / 4743 points
+I20251228 11:27:00.178848 31124 incremental_pipeline.cc:42] Retriangulation and Global bundle adjustment
+I20251228 11:27:00.371879 31124 incremental_pipeline.cc:390] Registering image #40 (6)
+I20251228 11:27:00.371910 31124 incremental_pipeline.cc:393] => Image sees 90 / 1788 points
+I20251228 11:27:00.932952 31124 incremental_pipeline.cc:42] Retriangulation and Global bundle adjustment
+I20251228 11:27:02.114241 31124 incremental_pipeline.cc:390] Registering image #39 (7)
+I20251228 11:27:02.114279 31124 incremental_pipeline.cc:393] => Image sees 170 / 905 points
+I20251228 11:27:02.375088 31124 incremental_pipeline.cc:42] Retriangulation and Global bundle adjustment
+I20251228 11:27:02.908864 31124 incremental_pipeline.cc:390] Registering image #44 (8)
+I20251228 11:27:02.908946 31124 incremental_pipeline.cc:393] => Image sees 149 / 991 points
+I20251228 11:27:03.116925 31124 incremental_pipeline.cc:42] Retriangulation and Global bundle adjustment

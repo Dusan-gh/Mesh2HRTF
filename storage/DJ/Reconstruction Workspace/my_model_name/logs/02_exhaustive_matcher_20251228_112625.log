@@ -1,0 +1,16 @@
+I20251228 11:26:44.080006 12068 misc.cc:44] 
+==============================================================================
+Feature matching
+==============================================================================
+I20251228 11:26:44.081880 28480 sift.cc:1426] Creating SIFT GPU feature matcher
+I20251228 11:26:44.082709 20744 sift.cc:1426] Creating SIFT GPU feature matcher
+I20251228 11:26:44.158689 12068 pairing.cc:168] Generating exhaustive image pairs...
+I20251228 11:26:44.158960 12068 pairing.cc:201] Matching block [1/2, 1/2]
+I20251228 11:26:53.883984 12068 feature_matching.cc:46] in 9.725s
+I20251228 11:26:53.888667 12068 pairing.cc:201] Matching block [1/2, 2/2]
+I20251228 11:26:54.303604 12068 feature_matching.cc:46] in 0.415s
+I20251228 11:26:54.303995 12068 pairing.cc:201] Matching block [2/2, 1/2]
+I20251228 11:26:58.228183 12068 feature_matching.cc:46] in 3.924s
+I20251228 11:26:58.229656 12068 pairing.cc:201] Matching block [2/2, 2/2]
+I20251228 11:26:58.618699 12068 feature_matching.cc:46] in 0.389s
+I20251228 11:26:58.619170 12068 timer.cc:91] Elapsed time: 0.242 [minutes]
